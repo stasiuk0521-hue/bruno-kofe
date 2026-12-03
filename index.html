@@ -3,109 +3,209 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#211812">
 <title>Бруно Кофе — кофе с собой в Москве</title>
-<meta name="description" content="Бруно Кофе — кофе с собой, авторские напитки и сезонные вкусы. Москва, ул. Маршала Федоренко, 12.">
+<meta name="description" content="Бруно Кофе — кофе с собой и авторские напитки. Москва, ул. Маршала Федоренко, 12.">
 <style>
-:root{--bg:#f3eee5;--paper:#fffaf2;--ink:#26251f;--muted:#706d63;--green:#20372d;--line:#ded5c7;--accent:#b96f43}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
-a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:5;background:rgba(243,238,229,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Georgia,serif;font-size:24px;font-weight:700;color:var(--green);text-decoration:none}
-.navlinks{display:flex;gap:20px;font-size:14px}.navlinks a{text-decoration:none}
-.hero{padding:90px 0 80px}.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-size:13px}
-h1,h2{font-family:Georgia,serif;color:var(--green);line-height:1.02;margin:14px 0}
-h1{font-size:clamp(58px,10vw,112px);max-width:800px}.lead{font-size:20px;max-width:650px;color:#514e46}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-block;padding:13px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--green);font-weight:700}.btn.primary{background:var(--green);color:#fffaf2}
-.section{padding:76px 0}.paper{background:var(--paper);border-radius:28px;padding:36px}.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
-h2{font-size:clamp(38px,6vw,68px)}h3{font-family:Georgia,serif;color:var(--green);font-size:28px;margin-bottom:18px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:24px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.38)}
-.num{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:700}.card strong{display:block;font-family:Georgia,serif;color:var(--green);font-size:23px;margin:8px 0}
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.menu-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px}.menu-row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line)}.menu-row:last-child{border-bottom:0}.name{font-weight:700}.meta{display:block;color:var(--muted);font-size:13px;font-weight:400}.price{font-weight:700;white-space:nowrap}
-.note{color:var(--muted);font-size:14px}.season{background:var(--green);color:#fffaf2}.season h2,.season h3{color:#fffaf2}.season .menu-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18)}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}.gallery img{width:100%;height:340px;object-fit:cover;border-radius:24px;background:#ddd}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contactbox{padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--paper)}.contactbox a{color:var(--green);font-weight:700}
-footer{padding:40px 0 55px;color:var(--muted);font-size:14px}
-@media(max-width:760px){.navlinks{display:none}.hero{padding-top:60px}.intro,.menu-grid,.contact,.gallery{grid-template-columns:1fr}.cards{grid-template-columns:1fr}h1{font-size:58px}.paper{padding:24px}.gallery img{height:260px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#211812;--coffee:#39251c;--cream:#f4eee5;--paper:#fffaf3;--muted:#88796d;--caramel:#c77d4b;--line:#e6d9ca;--sage:#dce2d2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{background:var(--ink);color:var(--cream);overflow:hidden}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff24}
+.logo{font-family:'Playfair Display',Georgia,serif;font-size:25px;font-weight:700;letter-spacing:-.04em}
+.logo span{color:#d99a68}
+.nav{display:flex;gap:28px;color:#e5d8ca;font-size:14px}
+.nav a:hover{color:#e6a36e}
+.top-cta{border:1px solid #ffffff66;padding:10px 17px;border-radius:30px;font-size:13px}
+.hero{min-height:570px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:70px 0 84px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.22em;color:#d99a68;font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1{font:600 clamp(58px,8vw,104px)/.98 'Playfair Display',Georgia,serif;letter-spacing:-.055em;margin:22px 0}
+h1 em{font-weight:500;color:#d99a68}
+.hero-copy{max-width:570px;color:#d9cbbd;font-size:18px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:40px;font-size:14px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--caramel);color:#211812}
+.btn-primary:hover{background:#dda477;transform:translateY(-2px)}
+.btn-ghost{border:1px solid #ffffff55;color:#fff}
+.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+.art-glow{position:absolute;width:min(410px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b77a4b,#68422e 58%,#38251c 75%);box-shadow:0 30px 90px #0006}
+.cup{position:relative;width:220px;height:220px;border-radius:18px 18px 70px 70px;background:linear-gradient(110deg,#f8e9d4,#d8b99a 70%,#b98d6a);transform:rotate(-7deg);box-shadow:22px 25px 35px #160d09aa;display:flex;align-items:center;justify-content:center}
+.cup:before{content:'';position:absolute;top:-15px;left:-5px;width:230px;height:34px;border-radius:50%;background:linear-gradient(#fff7ea,#b58d6b);border:7px solid #6b4631}
+.cup:after{content:'';position:absolute;right:-72px;top:50px;width:82px;height:105px;border:17px solid #d9b99a;border-left:0;border-radius:0 55px 55px 0}
+.cup-mark{font:600 25px 'Playfair Display',Georgia,serif;color:#583b2b;text-align:center;line-height:1.1}
+.cup-mark small{display:block;font:700 8px 'DM Sans',sans-serif;letter-spacing:.2em;margin-top:8px}
+.steam{position:absolute;top:28px;left:45%;font:italic 54px Georgia;color:#f5e4d3;opacity:.65;transform:rotate(-10deg)}
+.art-caption{position:absolute;bottom:15px;right:4%;font:italic 16px 'Playfair Display',serif;color:#e9c5a5}
+.section{padding:90px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.2em;color:var(--caramel);font-weight:700;margin-bottom:12px}
+h2{font:600 clamp(40px,6vw,66px)/1.03 'Playfair Display',Georgia,serif;letter-spacing:-.045em;margin-bottom:0}
+.section-intro{max-width:400px;color:var(--muted);font-size:14px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.about-card{border-radius:24px;padding:34px;background:var(--paper);min-height:220px}
+.about-card.dark{background:var(--sage)}
+.about-card .number{font:italic 18px 'Playfair Display',serif;color:var(--caramel)}
+.about-card h3{font:600 27px 'Playfair Display',Georgia,serif;margin:28px 0 8px}
+.about-card p{color:var(--muted);margin:0;max-width:440px}
+.menu-section{background:#e9e0d4}
+.menu-intro{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:36px}
+.menu-intro p{max-width:420px;color:var(--muted);font-size:14px;margin:0}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.menu-card{background:var(--paper);border:1px solid #e8dccf;border-radius:22px;padding:28px 30px}
+.menu-card h3{font:600 29px 'Playfair Display',Georgia,serif;margin-bottom:18px}
+.menu-sub{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--caramel);font-weight:700;margin:26px 0 8px}
+.menu-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.menu-row:last-child{border-bottom:0}
+.drink-name{font-weight:600;font-size:15px}
+.drink-desc{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:2px}
+.price{font-weight:700;font-size:14px;white-space:nowrap;color:var(--coffee);font-variant-numeric:tabular-nums}
+.price small{display:block;font-size:9px;color:var(--muted);font-weight:500;text-align:right}
+.addons{margin-top:18px;padding:18px 20px;border-radius:16px;background:var(--coffee);color:#f8eee3;display:flex;flex-wrap:wrap;gap:10px 24px;font-size:12px}
+.addons strong{color:#e6a36e}
+.menu-note{font-size:12px;color:var(--muted);margin:20px 2px 0}
+.signature{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.signature:after{content:'BRUNO';position:absolute;right:-20px;bottom:-80px;font:700 190px 'Playfair Display',Georgia,serif;color:#ffffff08;pointer-events:none}
+.signature .section-intro{color:#c9b9aa}
+.signature h2{color:var(--cream)}
+.signature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;position:relative;z-index:1}
+.signature-item{padding:23px;border:1px solid #ffffff28;border-radius:18px;background:#ffffff08}
+.signature-item span{font-size:10px;letter-spacing:.15em;color:#d99a68;text-transform:uppercase}
+.signature-item h3{font:500 23px 'Playfair Display',Georgia,serif;margin:14px 0 5px}
+.signature-item p{font-size:12px;color:#c9b9aa;margin:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px}
+.contact-card h3{font:600 25px 'Playfair Display',Georgia,serif;margin:10px 0}
+.contact-card p{font-size:14px;color:var(--muted);margin-bottom:18px}
+.contact-link{color:#9a572f;font-size:14px;font-weight:700}
+footer{background:var(--ink);color:#c9b9aa;padding:30px 0;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.footer-brand{font:600 20px 'Playfair Display',Georgia,serif;color:var(--cream)}
+@media(max-width:760px){
+.wrap{width:min(100% - 32px,560px)}
+.topbar{height:66px}.nav{display:none}.top-cta{font-size:11px;padding:9px 13px}
+.hero{grid-template-columns:1fr;padding:58px 0 50px;gap:10px;min-height:auto}
+h1{font-size:64px}.hero-copy{font-size:16px}.hero-art{min-height:300px}
+.art-glow{width:280px}.cup{transform:scale(.8) rotate(-7deg)}.steam{top:0}
+.section{padding:65px 0}.section-head,.menu-intro{display:block}.section-intro,.menu-intro p{margin-top:18px}
+.about-grid,.menu-grid,.contact-grid{grid-template-columns:1fr}
+.about-card{min-height:180px;padding:27px}.menu-card{padding:23px 20px}
+.signature-grid{grid-template-columns:1fr}.signature:after{font-size:100px;bottom:-35px}
+.footer-inner{align-items:flex-start;flex-direction:column}
+}
 </style>
 </head>
 <body>
-<nav><div class="wrap nav"><a class="brand" href="#">Бруно Кофе</a><div class="navlinks"><a href="#menu">Меню</a><a href="#contacts">Контакты</a></div></div></nav>
+<header id="top">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="logo" href="#top">Бруно <span>Кофе.</span></a>
+      <nav class="nav"><a href="#about">О нас</a><a href="#menu">Меню</a><a href="#signature">Наши вкусы</a><a href="#contacts">Контакты</a></nav>
+      <a class="top-cta" href="https://yandex.ru/maps/org/bruno_kofe/239144612696?si=mtzd8bjbzj5v3yug0ye7nyzmqm">Найти нас ↗</a>
+    </div>
+    <div class="hero">
+      <div>
+        <div class="kicker">Кофе с собой · Москва</div>
+        <h1>Бруно.<br>Кофе.<br><em>Твой ритм.</em></h1>
+        <p class="hero-copy">Любимый кофе, авторские сочетания и настроение, которое можно взять с собой. Заходи за своей чашкой.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Смотреть меню</a>
+          <a class="btn btn-ghost" href="https://yandex.ru/maps/org/bruno_kofe/239144612696?si=mtzd8bjbzj5v3yug0ye7nyzmqm">Построить маршрут ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Иллюстрация чашки кофе">
+        <div class="art-glow"></div><div class="steam">~</div>
+        <div class="cup"><div class="cup-mark">БРУНО<small>COFFEE TO GO</small></div></div>
+        <div class="art-caption">Твой кофе. Твой ритм.</div>
+      </div>
+    </div>
+  </div>
+</header>
 
-<header class="hero"><div class="wrap">
-<div class="eyebrow">МОСКВА · МАРШАЛА ФЕДОРЕНКО</div>
-<h1>Бруно.<br>Кофе.<br>Твой ритм.</h1>
-<p class="lead">Кофе с собой, авторские напитки и чай. Заходите на Маршала Федоренко, 12.</p>
-<div class="actions">
-<a class="btn primary" href="#menu">Открыть меню</a>
-<a class="btn" href="tel:+79917674723">Позвонить</a>
-<a class="btn" href="https://wa.me/79917674723">WhatsApp</a>
-<a class="btn" href="https://yandex.ru/maps/org/bruno_kofe/239144612696?si=mtzd8bjbzj5v3yug0ye7nyzmqm">Маршрут</a>
-</div>
-</div></header>
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Немного о нас</div><h2>Хороший день<br>начинается с кофе.</h2></div><p class="section-intro">Бруно — место, где можно быстро взять любимую классику или открыть для себя новый вкус. Готовим напитки, чтобы ты мог продолжать свой ритм.</p></div>
+    <div class="about-grid">
+      <article class="about-card"><div class="number">01 / Каждый день</div><h3>Кофейная классика</h3><p>Эспрессо, американо, капучино, латте, флэт уайт и раф — знакомые вкусы на каждый день.</p></article>
+      <article class="about-card dark"><div class="number">02 / С характером</div><h3>Авторские напитки</h3><p>Халва, арахис, миндаль, кедровый орех и яркие сочетания — выбирай то, что подходит именно сегодня.</p></article>
+    </div>
+  </div>
+</section>
 
-<section class="section"><div class="wrap"><div class="paper intro">
-<div><div class="eyebrow">БРУНО КОФЕ</div><h2>Кофе, чай<br>и свои вкусы.</h2><p>На сайте — реальное меню с ценами из ваших фотографий. Никаких придуманных позиций и цен.</p></div>
-<div class="cards" style="grid-template-columns:1fr">
-<div class="card"><span class="num">01</span><strong>Кофе с собой</strong><span>Классика — от эспрессо и американо до капучино, латте, флэт уайта и рафа.</span></div>
-<div class="card"><span class="num">02</span><strong>Авторские напитки</strong><span>Орео, Сникерс, Баунти, миндаль, кедровый, оранж кофе и раф с халвой.</span></div>
-<div class="card"><span class="num">03</span><strong>Чай и сезонное</strong><span>Авторские чаи, какао, матча, глинтвейн, горячий шоколад и холодные напитки.</span></div>
-</div></div></div></section>
+<section class="section menu-section" id="menu">
+  <div class="wrap">
+    <div class="menu-intro"><div><div class="eyebrow">Меню Бруно</div><h2>Выбирай свой<br>любимый вкус.</h2></div><p>Цены указаны в рублях. Для напитков с двумя ценами: сначала 300 мл, затем 400 мл. Для кофе размеры указаны отдельно.</p></div>
+    <div class="menu-grid">
+      <article class="menu-card">
+        <h3>Кофе</h3>
+        <div class="menu-row"><div class="drink-name">Дабл эспрессо<span class="drink-desc">200 мл</span></div><div class="price">170 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Американо<span class="drink-desc">200 / 300 / 400 мл</span></div><div class="price">170 / 200 / 230 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Капучино<span class="drink-desc">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Латте<span class="drink-desc">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Флэт Уайт<span class="drink-desc">200 / 300 / 400 мл</span></div><div class="price">240 / 280 / 310 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Раф кофе<span class="drink-desc">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
+      </article>
+      <article class="menu-card">
+        <h3>Авторские напитки</h3>
+        <div class="menu-row"><div class="drink-name">Раф халва<span class="drink-desc">Халва / карамель / сливки / эспрессо</span></div><div class="price">320 / 350 ₽<small>300 / 400 мл</small></div></div>
+        <div class="menu-row"><div class="drink-name">Латте Oreo<span class="drink-desc">Печенье / шоколад / эспрессо / молоко</span></div><div class="price">300 / 330 ₽<small>300 / 400 мл</small></div></div>
+        <div class="menu-row"><div class="drink-name">Латте Сникерс<span class="drink-desc">Арахис / карамель / эспрессо / молоко</span></div><div class="price">300 / 330 ₽<small>300 / 400 мл</small></div></div>
+        <div class="menu-row"><div class="drink-name">Раф арахисовый<span class="drink-desc">Арахисовая паста / сливки / сироп</span></div><div class="price">320 / 350 ₽<small>300 / 400 мл</small></div></div>
+        <div class="menu-row"><div class="drink-name">Латте Миндаль<span class="drink-desc">Лепестки миндаля / сироп / молоко</span></div><div class="price">300 / 330 ₽<small>300 / 400 мл</small></div></div>
+        <div class="menu-row"><div class="drink-name">Латте кедровый<span class="drink-desc">Кедровые орехи / сироп / молоко</span></div><div class="price">310 / 340 ₽<small>300 / 400 мл</small></div></div>
+        <div class="menu-row"><div class="drink-name">Оранж кофе<span class="drink-desc">Апельсиновый сок / сироп / эспрессо</span></div><div class="price">300 / 330 ₽<small>300 / 400 мл</small></div></div>
+      </article>
+      <article class="menu-card">
+        <h3>Совсем не кофе</h3>
+        <div class="menu-row"><div class="drink-name">Какао натуральный<span class="drink-desc">300 / 400 мл</span></div><div class="price">260 / 290 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Горячий шоколад<span class="drink-desc">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Матча Латте<span class="drink-desc">300 / 400 мл</span></div><div class="price">260 / 280 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Глинтвейн<span class="drink-desc">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Чай<span class="drink-desc">300 / 400 мл</span></div><div class="price">100 / 130 ₽</div></div>
+        <div class="menu-sub">Авторские чаи</div>
+        <div class="menu-row"><div class="drink-name">Облепиха / имбирь<span class="drink-desc">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Малина / мята<span class="drink-desc">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Рябина / мёд<span class="drink-desc">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
+      </article>
+      <article class="menu-card">
+        <h3>Холодные напитки</h3>
+        <div class="menu-row"><div class="drink-name">Айс латте<span class="drink-desc">400 мл</span></div><div class="price">300 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Айс раф<span class="drink-desc">400 мл</span></div><div class="price">350 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Молочный коктейль<span class="drink-desc">400 мл</span></div><div class="price">350 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Бамбл кофе<span class="drink-desc">400 мл</span></div><div class="price">300 ₽</div></div>
+        <div class="menu-row"><div class="drink-name">Лимонад<span class="drink-desc">400 мл</span></div><div class="price">280 ₽</div></div>
+        <div class="menu-sub">Добавки</div>
+        <div class="addons"><span>Сироп <strong>40 ₽</strong></span><span>Альтернативное молоко <strong>90 ₽</strong></span><span>Безлактозное молоко <strong>40 ₽</strong></span><span>Шот эспрессо <strong>110 ₽</strong></span></div>
+      </article>
+    </div>
+    <p class="menu-note">Актуальность цен уточняйте в кофейне. Состав напитков может незначительно отличаться в зависимости от рецептуры.</p>
+  </div>
+</section>
 
-<section id="menu" class="section"><div class="wrap">
-<div class="eyebrow">МЕНЮ</div><h2>Выбирай<br>своё.</h2><p class="note">Цены указаны по присланной фотографии меню. Размеры 200 / 300 / 400 мл — там, где они доступны.</p>
-<div class="menu-grid">
-<div class="menu-card"><h3>Кофе</h3>
-<div class="menu-row"><div class="name">Дабл эспрессо<span class="meta">200 мл</span></div><div class="price">170 ₽</div></div>
-<div class="menu-row"><div class="name">Американо<span class="meta">200 / 300 / 400 мл</span></div><div class="price">170 / 200 / 230 ₽</div></div>
-<div class="menu-row"><div class="name">Капучино<span class="meta">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
-<div class="menu-row"><div class="name">Латте<span class="meta">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
-<div class="menu-row"><div class="name">Флэт Уайт<span class="meta">200 / 300 / 400 мл</span></div><div class="price">240 / 280 / 310 ₽</div></div>
-<div class="menu-row"><div class="name">Раф кофе<span class="meta">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
-<p class="note">Добавки: сироп — 40 ₽ · альтернативное молоко — 90 ₽ · безлактозное молоко — 40 ₽ · шот эспрессо — 110 ₽</p>
-</div>
+<section class="section signature" id="signature">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Попробуй что-то новое</div><h2>Вкус с характером.</h2></div><p class="section-intro">Авторские сочетания для тех дней, когда хочется не просто кофе, а маленького открытия.</p></div>
+    <div class="signature-grid">
+      <article class="signature-item"><span>Нежный</span><h3>Раф халва</h3><p>Сливочный вкус с нотами халвы и карамели.</p></article>
+      <article class="signature-item"><span>Ореховый</span><h3>Раф арахисовый</h3><p>Насыщенный арахисовый вкус и мягкая кофейная основа.</p></article>
+      <article class="signature-item"><span>Яркий</span><h3>Оранж кофе</h3><p>Эспрессо и цитрусовая свежесть в одной чашке.</p></article>
+    </div>
+  </div>
+</section>
 
-<div class="menu-card"><h3>Авторские</h3>
-<div class="menu-row"><div class="name">Раф халва<span class="meta">300 / 400 мл</span></div><div class="price">320 / 350 ₽</div></div>
-<div class="menu-row"><div class="name">Латте Oreo<span class="meta">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
-<div class="menu-row"><div class="name">Латте Сникерс<span class="meta">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
-<div class="menu-row"><div class="name">Раф арахисовый<span class="meta">300 / 400 мл</span></div><div class="price">320 / 350 ₽</div></div>
-<div class="menu-row"><div class="name">Латте Миндаль<span class="meta">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
-<div class="menu-row"><div class="name">Латте кедровый<span class="meta">300 / 400 мл</span></div><div class="price">310 / 340 ₽</div></div>
-<div class="menu-row"><div class="name">Оранж кофе<span class="meta">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
-</div>
-
-<div class="menu-card"><h3>Не кофе</h3>
-<div class="menu-row"><div class="name">Какао натуральный<span class="meta">300 / 400 мл</span></div><div class="price">260 / 290 ₽</div></div>
-<div class="menu-row"><div class="name">Горячий шоколад<span class="meta">300 / 400 мл</span></div><div class="price">300 / 330 ₽</div></div>
-<div class="menu-row"><div class="name">Матча Латте<span class="meta">300 / 400 мл</span></div><div class="price">260 / 280 ₽</div></div>
-<div class="menu-row"><div class="name">Глинтвейн<span class="meta">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
-<div class="menu-row"><div class="name">Чай<span class="meta">300 / 400 мл</span></div><div class="price">100 / 130 ₽</div></div>
-<h3 style="margin-top:28px">Авторские чаи</h3>
-<div class="menu-row"><div class="name">Облепиха / имбирь<span class="meta">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
-<div class="menu-row"><div class="name">Малина / мята<span class="meta">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
-<div class="menu-row"><div class="name">Рябина / мёд<span class="meta">300 / 400 мл</span></div><div class="price">240 / 260 ₽</div></div>
-</div>
-
-<div class="menu-card"><h3>Холодные</h3>
-<div class="menu-row"><div class="name">Айс латте<span class="meta">400 мл</span></div><div class="price">300 ₽</div></div>
-<div class="menu-row"><div class="name">Айс раф<span class="meta">400 мл</span></div><div class="price">350 ₽</div></div>
-<div class="menu-row"><div class="name">Молочный коктейль<span class="meta">400 мл</span></div><div class="price">350 ₽</div></div>
-<div class="menu-row"><div class="name">Бамбл кофе<span class="meta">400 мл</span></div><div class="price">300 ₽</div></div>
-<div class="menu-row"><div class="name">Лимонад<span class="meta">400 мл</span></div><div class="price">280 ₽</div></div>
-</div></div></div></section>
-
-<section class="section"><div class="wrap"><div class="paper">
-<div class="eyebrow">БРУНО КОФЕ</div><h2>Сезон меняется.<br>Вкус остаётся.</h2>
-<p>Этот блок можно менять каждый сезон — достаточно прислать новую фотографию меню.</p>
-</div></div></section>
-
-<section id="contacts" class="section"><div class="wrap"><div class="eyebrow">КОНТАКТЫ</div><h2>Заходите<br>к Бруно.</h2>
-<div class="contact">
-<div class="contactbox"><div class="eyebrow">АДРЕС</div><h3>Москва, ул. Маршала Федоренко, 12</h3><a href="https://yandex.ru/maps/org/bruno_kofe/239144612696?si=mtzd8bjbzj5v3yug0ye7nyzmqm">Открыть карту →</a></div>
-<div class="contactbox"><div class="eyebrow">ТЕЛЕФОН</div><h3><a href="tel:+79917674723">+7 (991) 767-47-23</a></h3><a href="https://wa.me/79917674723">Написать в WhatsApp →</a></div>
-</div>
-<div class="paper" style="margin-top:18px"><div class="eyebrow">ЯНДЕКС КАРТЫ</div><h3><a href="https://yandex.ru/maps/org/bruno_kofe/239144612696?si=mtzd8bjbzj5v3yug0ye7nyzmqm">Бруно Кофе →</a></h3><p class="note">Все фото, отзывы и маршрут — в Яндекс Картах.</p></div>
-</div></section>
-
-<footer><div class="wrap">© 2026 Бруно Кофе · Москва, ул. Маршала Федоренко, 12<br><br>Твой кофе. Твой ритм.</div></footer>
-</body></html>
+<section class="section" id="contacts">
+  <div class="wrap">
+    <div class="eyebrow">Ждём тебя</div><h2>Забегай за<br>своим кофе.</h2>
+    <div class="contact-grid">
+      <div class="contact-card"><div class="eyebrow">Наш адрес</div><h3>Москва, Маршала Федоренко, 12</h3><p>Построй маршрут до кофейни в Яндекс Картах.</p><a class="contact-link" href="https://yandex.ru/maps/org/bruno_kofe/239144612696?si=mtzd8bjbzj5v3yug0ye7nyzmqm">Открыть карту ↗</a></div>
+      <div class="contact-card"><div class="eyebrow">Связаться</div><h3>Бруно Кофе</h3><p>Позвони нам или напиши в WhatsApp.</p><a class="contact-link" href="tel:+79917674723">+7 (991) 767-47-23</a><br><a class="contact-link" href="https://wa.me/79917674723">Написать в WhatsApp ↗</a></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap footer-inner"><div class="footer-brand">Бруно Кофе.</div><div>© 2026 · Москва, ул. Маршала Федоренко, 12</div><div>Твой кофе. Твой ритм.</div></div></footer>
+</body>
+</html>
